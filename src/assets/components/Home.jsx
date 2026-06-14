@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 
 const Home = () => {
@@ -11,8 +12,9 @@ const Home = () => {
             Discover the hidden gems, breathtaking mountains, ancient
             heritage, and unforgettable adventures that Nepal has to offer.
           </p>
-
-          <button>Explore Nepal</button>
+           <Link to ="/explore">
+          <button onClick={()=> navigate ("/explore")}>Explore Nepal</button>
+          </Link>
         </div>
       </div>
     </div>
